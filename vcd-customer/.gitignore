@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+*.tfplan
+*.log
+token.json
+
+# Customer details stay out of git.
+*.tfvars
+!customers/example.tfvars
