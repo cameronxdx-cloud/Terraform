@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and replace these example values.
+tier1_gateway_name = "T1-GW"
+vip                = "10.10.50.100"
+
+servers = {
+  web-01 = "10.10.20.11"
+  web-02 = "10.10.20.12"
+}
+
+# health_check_path = "/health"
+# sticky_sessions   = true
+# certificate_name  = "web-cert"
